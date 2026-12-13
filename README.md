@@ -1,32 +1,32 @@
-<img src="https://64.media.tumblr.com/tumblr_mag654veLk1qk4bw7o1_500.gif" min-width="400px" max-width="400px" width="400px" align="right" alt="Computador iuriCode">
+### Hi, I'm Igor Pedrosa 👋
 
-<p align="left"> 
-  Hello, my name is Igor Pedrosa 😁 Web Developer 💻 <br />
-  Internet Computer Technician 🧑‍🎓<br />
-  Bachelor's Degree in Software Engineering ⌛️<br />
-</p>
+Full-stack developer working with **TypeScript** end to end: React/Next.js and Angular on the front, Node.js/NestJS on the back, and **AWS** with infrastructure as code underneath. I care about systems that are tested, observable and cheap to run.
 
-<p align="left">
-  🦄 Skills:  <br/>
+## 🎓 B.Sc. in Software Engineering (in progress) · Technical Degree in Web Development
 
-  <img width="25" title="HTML5" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
-  <img width="25" title="CSS3" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
-  <img width="25" title="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-  <img width="25" height="25" title="TypeScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />
-  <img width="25" title="ReactJS" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-  <img width="25" title="Next.js" src="https://cdn.worldvectorlogo.com/logos/next-js.svg" />
-  <img width="25" title="Angular" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" />
-  <img width="25" height="25" title="NodeJS" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-  <img width="25" title="Firebase" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" />
-  <img width="25" title="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />        
-  <img width="25" title="Jest" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" /> 
-</p>
+### 🎬 Featured project: [zerocast](https://github.com/IgorLAP/zerocast)
 
-<p align="left">
-  💌 Contact-me:  <br/>
-  <a href="mailto:ilap1036@gmail.com" alt="Gmail">
-  <img src="https://img.shields.io/badge/-Gmail-FF0000?style=flat-square&labelColor=FF0000&logo=gmail&logoColor=white" /></a>
+Video streaming with adaptive bitrate, built to run at **zero infrastructure cost by design**. Live at **[zerocast.dev](https://zerocast.dev)**.
 
-  <a href="https://www.linkedin.com/in/igor-pedrosa/" alt="Linkedin">
-  <img src="https://img.shields.io/badge/-Linkedin-0e76a8?style=flat-square&logo=Linkedin&logoColor=white&link=LINK-DO-SEU-LINKEDIN" /></a>
-</p>
+- **Streaming:** HLS (fMP4, 360p–1080p) on Cloudflare R2 behind the Cloudflare cache, played with hls.js
+- **API:** NestJS on AWS Lambda behind CloudFront, PostgreSQL on Neon with Drizzle, accounts with email confirmation and database sessions
+- **Infra & delivery:** Terraform, GitHub Actions deploying with OIDC (no static keys), Nx monorepo
+- **Quality:** Vitest, Testing Library, Cypress E2E, ADRs for every architectural decision
+
+---
+
+### 🧰 Stack
+
+|                  |                                                                                  |
+| ---------------- | -------------------------------------------------------------------------------- |
+| **Frontend**     | React, Next.js, Angular, TypeScript, HTML/CSS                                    |
+| **Backend**      | Node.js, NestJS, PostgreSQL, Drizzle, Python                                     |
+| **Cloud & IaC**  | AWS (Lambda, CloudFront, SSM, IAM), Cloudflare (R2, DNS, WAF), Terraform, Vercel |
+| **Testing & CI** | Vitest, Jest, Testing Library, Cypress, GitHub Actions                           |
+
+---
+
+### 📫 Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igor-pedrosa/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ilap1036@gmail.com)

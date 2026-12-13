@@ -17,12 +17,13 @@ Video streaming with adaptive bitrate, built to run at **zero infrastructure cos
 
 ### 🧰 Stack
 
-|                  |                                                                                  |
-| ---------------- | -------------------------------------------------------------------------------- |
-| **Frontend**     | React, Next.js, Angular, TypeScript, HTML/CSS                                    |
-| **Backend**      | Node.js, NestJS, PostgreSQL, Drizzle, Python                                     |
-| **Cloud & IaC**  | AWS (Lambda, CloudFront, SSM, IAM), Cloudflare (R2, DNS, WAF), Terraform, Vercel |
-| **Testing & CI** | Vitest, Jest, Testing Library, Cypress, GitHub Actions                           |
+|                     |                                                                                          |
+| ------------------- | ---------------------------------------------------------------------------------------- |
+| **Frontend**        | React, Next.js, Angular, TypeScript, HTML/CSS                                            |
+| **Backend**         | Node.js, NestJS, PostgreSQL, Drizzle, Python                                             |
+| **Cloud & IaC**     | AWS (Lambda, CloudFront, SSM, IAM), Cloudflare (R2, DNS, WAF), Terraform, Vercel         |
+| **Testing & CI**    | Vitest, Jest, Testing Library, Cypress, GitHub Actions                                   |
+| **AI-assisted dev** | Claude Code, Codex: agent workflows, subagents, custom skills and engineering guidelines |
 
 ---
 
